@@ -1,0 +1,19 @@
+# simulator outputs
+*.vcd
+*.vvp
+sim
+a.out
+xcelium.d/
+waves.shm/
+*.shm/
+xrun.log
+xrun.history
+xrun.key
+.simvision/
+*.log
+*.history
+INCA_libs/
+csrc/
+simv*
+DVEfiles/
+ucli.key
